@@ -1,0 +1,1 @@
+// Este archivo es opcional - el popup.js inyecta el CSS directamente
